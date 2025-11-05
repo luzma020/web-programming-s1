@@ -1,0 +1,21 @@
+<html>
+<head>
+<title>change image</title>
+
+</head>
+<body>
+<h1>click the image to change image</h1>
+<img id="i"src="img3.jpg"onmouseover="changei()"onmouseout="setold()">
+<script>
+function changei()
+{
+document.getElementById("i").src="img2.jpg";
+}
+function setold()
+{
+document.getElementById("i").src="img3.jpg";
+}
+</script>
+</body>
+</html>
+

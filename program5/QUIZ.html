@@ -1,0 +1,49 @@
+<html>
+<head>
+<title>
+QUIZ</title>
+<style>
+body{
+background-color:pink;
+}
+h1{text-align:center;
+color:yellow
+}
+</style>
+</head>
+<body>
+<script>
+function mark(){
+let score=0;
+if(document.getElementById("a").checked)
+{
+score++;
+}
+if(document.getElementById("b").checked)
+{score++;
+}
+if(document.getElementById("c").checked)
+{score++;
+}
+document.getElementById("s").innerHTML="SCORE:"+score;}
+</script>
+<h1>ONLINE QUIZ</h1>
+<h3>What is html</h3>
+<input type="radio"name="c">HYPER TEXT MARKUP</input><br>
+<input type="radio"name="c"id="a">HYPER TEXT MARKUP Language</input><br>
+<input type="radio"name="c">HYPER MARKUP LANGUAGE</input><br>
+<input type="radio"name="c">HYPER TEXT</input><br>
+<h3>What is css?</h3>
+<input type="radio"name="a"id="b">CASCADING STYLE SHEET</input><br>
+<input type="radio"name="a">CASUAL STYLE SHEET</input><br>
+<input type="radio"name="a">CONTROL SHEETS</input><br>
+<input type="radio"name="a">CASCADING STYLES</input><br>
+<h3>What is js?</h3>
+<input type="radio"name="b">JAVA</input><br>
+<input type="radio"name="b">JAVA TEST</input><br>
+<input type="radio"name="b">JAVA STYLE</input><br>
+<input type="radio"name="b"id="c">JAVA SCRIPT</input><br>
+<h3 id="s">SCORE:</h3>
+<input type="SUBMIT"onclick="mark()">
+</body>
+</html>
